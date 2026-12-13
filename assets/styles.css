@@ -381,6 +381,9 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .foot-meta{display:flex;flex-wrap:wrap;gap:8px 32px}
 .foot a{text-decoration:none;color:inherit;transition:color .2s}
 .foot a:hover{color:#fff}
+.foot-social{display:inline-flex;align-items:center;gap:14px}
+.foot-social a{display:inline-flex;width:20px;height:20px}
+.foot-social svg{width:20px;height:20px}
 
 /* pre-JS holding state for the hero only; JS reveals it, and removes .js if it cannot run */
 .js .status,.js .word,.js .row .chev,.js .hero-lower{opacity:0}
