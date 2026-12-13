@@ -2,7 +2,10 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<!-- noindex is intentional: /demo/ is a product demo, not a search landing page. Keep it out of search results and out of sitemap.xml. -->
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <title>Areyos Live Demo (sample data) | Areyos</title>
 <meta name="description" content="A rough working demo of Areyos QR indoor navigation, using sample data. Scan a code, pick a place and follow the route.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -117,7 +120,7 @@ h1,h2,h3,p{margin:0}
     <div class="codes" id="codes"></div>
     <form class="typed" id="typed"><label class="sr" for="codeIn">Code</label><input id="codeIn" placeholder="Or type the code, e.g. AR-G-ENT" autocomplete="off"><button class="btn p" type="submit">Go</button></form>
     <div class="err" id="err" role="alert"></div>
-    <p class="rough">This is a rough demo. For a detailed demo, reach out at <a href="mailto:sales@areyos.in">sales@areyos.in</a></p>
+    <p class="rough">This is a rough demo. For a detailed demo, reach out at <a href="mailto:info@areyos.in">info@areyos.in</a></p>
   </section>
 
   <section class="screen" id="s-map" aria-label="Choose a destination">
@@ -139,10 +142,10 @@ h1,h2,h3,p{margin:0}
   <section class="screen arr" id="s-arr" aria-label="Arrived">
     <div class="badge"><svg><use href="#ch"/></svg></div><h2>You've arrived</h2><p id="arrP"></p>
     <div class="btns"><button class="btn p" id="done">Done</button><button class="btn" id="find">Find a place</button><button class="btn" id="scanAgain">Scan code</button></div>
-    <p class="rough">This is a rough demo. For a detailed demo, reach out at <a href="mailto:sales@areyos.in">sales@areyos.in</a></p>
+    <p class="rough">This is a rough demo. For a detailed demo, reach out at <a href="mailto:info@areyos.in">info@areyos.in</a></p>
   </section>
 </div></div>
-<p class="note">Demo with sample data. The blue dot marks where you last scanned. Scan another code to update your location.<br><br>This is a rough demo. For a detailed demo, reach out at <a href="mailto:sales@areyos.in" style="color:var(--blue)">sales@areyos.in</a></p>
+<p class="note">Demo with sample data. The blue dot marks where you last scanned. Scan another code to update your location.<br><br>This is a rough demo. For a detailed demo, reach out at <a href="mailto:info@areyos.in" style="color:var(--blue)">info@areyos.in</a></p>
 <script>
 (function(){
 'use strict';
